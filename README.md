@@ -2,6 +2,8 @@
 
 Automatically download NASA's Astronomy Picture of the Day (APOD) images, crop and watermark them for Instagram, and generate a content calendar — all on autopilot.
 
+Detailed APOD API notes are in [`docs/APOD_API_DOCUMENTATION.md`](docs/APOD_API_DOCUMENTATION.md).
+
 ## Project Structure
 
 ```
